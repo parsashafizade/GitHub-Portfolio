@@ -7,7 +7,7 @@
      aria-labelledby="title desc">
 
   <title id="title">Parsa Shafizade — GitHub Activity</title>
-  <desc id="desc">GitHub activity for Parsa Shafizade: 266 contributions this year, 108 active days this year, 10 public repositories, and 15 total stars. Updated Dec 1, 2026.</desc>
+  <desc id="desc">GitHub activity for Parsa Shafizade: 267 contributions this year, 109 active days this year, 10 public repositories, and 15 total stars. Updated Dec 3, 2026.</desc>
 
   <defs>
     <!-- BACKGROUND -->
@@ -301,7 +301,7 @@
             fill="#F8FAFC"
             font-size="29"
             font-weight="720">
-        266
+        267
       </text>
 
       <text x="300"
@@ -334,7 +334,7 @@
             fill="#F8FAFC"
             font-size="29"
             font-weight="720">
-        108
+        109
       </text>
 
       <text x="440"
@@ -643,12 +643,12 @@
             fill="#38BDF8"
             opacity="0.85"/>
       <rect x="813"
-            y="169"
+            y="188"
             width="13"
-            height="21"
-            rx="2.5"
-            fill="#38BDF8"
-            opacity="0.85"/>
+            height="2"
+            rx="1"
+            fill="#334155"
+            opacity="0.52"/>
     </g>
 
     <g clip-path="url(#activity-clip)">
@@ -669,6 +669,6 @@
         class="ui"
         fill="#475569"
         font-size="8.5">
-    Updated Dec 1, 2026
+    Updated Dec 3, 2026
   </text>
 </svg>
